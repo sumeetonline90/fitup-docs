@@ -1,0 +1,44 @@
+### **Privacy Policy for Fitup**
+
+Create a new file in your `fitup-docs` repository named **`privacy-policy.md`** and paste the following text:
+
+---
+
+# Privacy Policy
+
+**Last Updated: January 29, 2026**
+
+Fitup ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share your information when you use the Fitup mobile application.
+
+### **1. Information We Collect**
+
+* **Health and Medical Data:** We collect sensitive health information that you provide, including medical lab reports (PDF/Images). Our AI extracts vitals such as Thyroid levels (T3, T4, TSH), Vitamin levels (D, B-12), and metabolic markers.
+* **Fitness and Activity Data:** Through integration with Android Health Connect, we access step counts, distance, and calories burned to provide activity summaries.
+* **Dietary Information:** We collect logs of food items consumed to provide nutritional insights.
+* **Personal Information:** Basic profile details like name, age, and gender provided during registration.
+
+### **2. How We Use Your Information**
+
+* **AI Analysis:** We use Google Gemini AI to parse uploaded medical documents and generate holistic health insights.
+* **Personalized Experience:** To track trends in your vitals and provide a structured workout and diet regime.
+* **App Improvements:** To monitor app performance and fix bugs.
+
+### **3. Data Storage and Security**
+
+* **Firestore Database:** Your data is stored securely using Firebase.
+* **No Third-Party Sale:** We do not sell your personal or health data to third parties.
+* **Medical Disclaimer:** Information provided by the app is for tracking purposes only and is not a substitute for professional medical advice.
+
+### **4. Your Rights and Data Deletion**
+
+* **Access and Export:** You may view your data within the app at any time.
+* **Deletion:** You can request permanent deletion of your account and all associated data by emailing **fitupapp@gmail.com** or visiting our [Account Deletion Page](https://www.google.com/search?q=https://sumeetonline90.github.io/fitup-docs/delete-account).
+
+### **5. Contact Us**
+
+If you have any questions about this Privacy Policy, please contact us at: **fitupapp@gmail.com**.
+
+---
+
+
+**Would you like me to help you draft the "Data Safety" questionnaire answers for the Play Console?** Since you handle Vitamin D and B-12 data, you must answer specific questions about "Health and Fitness" data collection.
